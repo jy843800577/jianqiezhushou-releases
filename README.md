@@ -14,4 +14,4 @@
 
 - `JianQieZhuShou-Setup-v2.2.2-win-x64.exe`：`10a32af160041709a2273508be7a70e1d2494fcacb2a6590bea69b4a1f90dfb9`
 - `app.asar.zip`：`aba98f1e6cee91af559928f90b4eceee984091851ec5a5010aa4f672edb51a97`
-- `latest.json`：`deebbe6e52a24627b03bc84539980c3a1d227c5542181ea454f723486cd35bb7`
+- `latest.json`：`da762df909e21c45bc9d872019e1e8cc4b74cc4d551b6eee0b9140b03aca3901`
